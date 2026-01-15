@@ -1,0 +1,16 @@
+<html>
+    <head>
+       <title>replet</title>
+       <link> href="style.css" rel="stilesheet" type text/css />
+    </head>
+
+    <body>
+        <h2>welcome to codeingal</h2>
+         <center>
+            <img src="image.jpg" alt=plants width="500" height="500">
+          </center>
+        </body>
+
+
+        </html>
+       "
